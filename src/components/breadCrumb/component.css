@@ -1,0 +1,35 @@
+.breadCrumb {
+    display: flex;
+    width: 1374px;
+    height: 44px;
+    margin: auto;
+    gap: 15px;
+    padding-top: 10px;
+    align-items: center;
+}
+
+.breadCrumb img {
+    width: 24px;
+    height: 24px;
+}
+
+.breadCrumb p {
+    color: aliceblue;
+    font-weight: 500;
+    font-size: 14px;
+    padding-top: 10px;
+}
+
+#id1 {
+    width: 14px;
+    height: 14px;
+}
+
+#id2 {
+    font-weight: 500;
+    font-size: 14px;
+    color: rgba(109, 114, 116, 1);
+    padding-top: 20px;
+}
+
+

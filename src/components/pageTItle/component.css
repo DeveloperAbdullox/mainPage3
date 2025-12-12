@@ -1,0 +1,19 @@
+.pageTitle {
+    display: flex;
+    width: 320px;
+    height: 100px;
+    margin-left: 235px;
+    margin-top: 15px;
+    align-items: center;
+    border-radius: 8px;
+    border: 1px solid rgba(35, 38, 39, 1);
+    background-color: rgba(26, 29, 31, 1);
+}
+
+
+.pageTitle h1 {
+    margin-left: -25px;
+    font-weight: 700;
+    font-size: 35px;
+    color: rgba(247, 249, 250, 1);
+}

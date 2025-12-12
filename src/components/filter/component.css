@@ -1,0 +1,57 @@
+.filter {
+    width: 285px;
+    height: 276px;
+    border-radius: 8px;
+    margin-left: 235px;
+    margin-top: -885px;
+    padding: 20px;
+    background-color: rgba(26, 29, 31, 1);
+}
+
+.filter-item1 {
+    display: flex;
+    justify-content: space-between;
+}
+
+#filter {
+    font-weight: 500;
+    font-size: 18px;
+    color: aliceblue;
+}
+
+#tozalash {
+    color: rgba(28, 146, 224, 1);
+    font-weight: 400;
+    font-size: 16px;
+}
+
+#P1, #P2 {
+    color: rgba(247, 249, 250, 0.6);
+    font-weight: 500;
+    font-size: 12px;
+}
+
+.filter-item2,
+.filter-item3 {
+    display: flex;
+    width: 286px;
+    height: 54px;
+    border: 1px solid rgba(35, 38, 39, 1);
+    border-radius: 8px;
+    justify-content: space-between;
+    background-color: rgba(21, 24, 26, 1);
+}
+
+#img8 {
+    width: 24px;
+    height: 24px;
+    padding-top: 13px;
+    padding-right: 10px;
+}
+
+#barchasi {
+    color: rgba(247, 249, 250, 1);
+    font-weight: 500;
+    font-size: 17px;
+    padding-left: 10px;
+}
